@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    background-color: #000;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.main-title {
+    padding: 30px 10px;
+    font-size: 24px;
+    text-transform: uppercase;
+    color: #fff;
+    background: #000;
+}
+
+.section {
+    margin-bottom: 100px;
+}
+
+.banner-text {
+    width: 100%;
+    padding: 20px 0;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.red-line {
+    background-color: #d21034;
+}
+
+.blue-line {
+    background-color: #003893;
+}
+
+.image-box {
+    width: 95%;
+    max-width: 800px;
+    height: 800px;
+    margin: 0 auto;
+    background-size: cover;
+    background-position: center;
+    border: 2px solid #333;
+}
+
+.header-bg {
+    background-image: url('fond.jpg');
+}
+
+.flag-bg {
+    background-image: url('drapeau.jpg');
+}
+
+.players-bg {
+    background-image: url('joueurs.jpg');
+}
+
+.pitch-bg {
+    background-image: url('terrain.jpg');
+}
+
+.footer-section {
+    background: #111;
+    padding: 40px 10px;
+    border-top: 4px solid #003893;
+}
+
+.profil-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.my-photo {
+    width: 500px;
+    height: 700px;
+    border-radius: 30px;
+    border: 5px solid white;
+}
+
+.my-info {text-align: left; max-width: 400px;}
+.my-info p {margin: 5px 0;}
+.name {font-size: 20px; font-weight: bold; color: #d21034;}
+
+.wa-btn {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.copyright {
+    margin-top: 30px;
+    font-size: 14px;
+    opacity: 0.7;
+}
